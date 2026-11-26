@@ -74,7 +74,7 @@
         <div class="card-body text-center">
 
           <h2 class="mb-2" style="font-weight: bold;">Akses Ujian Akhir Semester Ganjil</h2>
-          <h4 class="mb-2">Tahun Ajaran 2025/2026</h4>
+          <h4 class="mb-2">Tahun Ajaran 2026/2027</h4>
           <p class="text-muted">Masukkan kode akses yang diberikan untuk tanggal ujian.</p>
 
           <form id="accessForm" onsubmit="return handleAccess(event)">
@@ -83,7 +83,7 @@
           </form>
 
           <p class="mt-3 small text-muted">
-            Tanggal Ujian: 4, 5, 6, 8, 9, 10 Desember 2025<br>
+            Tanggal Ujian: 2, 3, 4, 7, 8, 9 Desember 2026<br>
             Kelas: 10, 11, 12 (TKR)
           </p>
 
@@ -96,12 +96,13 @@
 <script>
 /* Mapping kode akses → file ujian sesuai hari */
 const kodeMap = {
-  'U1puASK-': 'kode akses/ujian-4.html',
-  'U2PoKLm-': 'kode akses/ujian-5.html',
-  'U3LoASa-': 'kode akses/ujian-6.html',
-  'U3QkLM-': 'kode akses/ujian-8.html',
-  'U4GJLn-': 'kode akses/ujian-9.html',
-  'U5KKmI-': 'kode akses/ujian-susulan.html'
+  'U1puASK': 'kode akses/ujian-2.html',
+  'U2PoKLm': 'kode akses/ujian-3.html',
+  'U3LoASa': 'kode akses/ujian-4.html',
+  'U3QkLM': 'kode akses/ujian-7.html',
+  'U4GJLn': 'kode akses/ujian-8.html',
+  'U4GJLn': 'kode akses/ujian-9.html',
+  'U5KKmI': 'kode akses/ujian-susulan.html'
 };
 
 function handleAccess(e){
